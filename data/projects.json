@@ -1,10 +1,10 @@
 {
   "serie": [
     {
-      "id": "radar-kev",
-      "title": "Radar KEV",
+      "id": "atalaya",
+      "title": "Atalaya",
       "status": "en-desarrollo",
-      "summary": "Panel de las vulnerabilidades que CISA confirma como explotadas. Descarga el catálogo KEV, lo limpia con pandas, lo guarda en SQLite y lo sirve con una API Flask a un panel con gráficas. Apps Script revisa el catálogo cada día y avisa por email de las novedades.",
+      "summary": "Recopilador de vulnerabilidades que une tres fuentes: el catálogo KEV de CISA, la lista oficial de CVE.org y la base de datos europea EUVD de ENISA. Convierte los datos a un formato común, resuelve los conflictos entre fuentes y los publica en un panel que se actualiza solo cada día.",
       "stack": [
         "Python",
         "pandas",
@@ -12,7 +12,8 @@
         "Flask",
         "JavaScript",
         "Chart.js",
-        "Apps Script"
+        "Apps Script",
+        "GitHub Actions"
       ],
       "demo": null,
       "repo": null
@@ -21,7 +22,7 @@
       "id": "priorizador",
       "title": "Priorizador de vulnerabilidades",
       "status": "planificado",
-      "summary": "Recibe un informe de hallazgos en CSV y enriquece cada CVE con su CVSS (NVD), su probabilidad de explotación (EPSS) y si está en el KEV, para ordenar qué parchear primero. Genera el informe de afectación en Google Docs.",
+      "summary": "Recibe un informe de hallazgos en CSV y lo cruza con la base de datos de Atalaya, el CVSS de NVD y la probabilidad de explotación (EPSS) para ordenar qué parchear primero. Genera el informe de afectación en Google Docs.",
       "stack": [
         "Python",
         "FastAPI",
