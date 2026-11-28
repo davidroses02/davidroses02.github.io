@@ -1,31 +1,235 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="google-site-verification" content="RD94UMDTwSpIRgtt-ocw6YdiqyoPmK7fky6kTVNZlzE" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-     <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
-    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
-    <link rel="stylesheet" href="css/normalize.css">
-    <link rel="stylesheet" href="css/style.css">
-    <title>DavidRosas</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="google-site-verification" content="RD94UMDTwSpIRgtt-ocw6YdiqyoPmK7fky6kTVNZlzE">
+  <title>David Rosas · Analista SOC y especialista SIEM</title>
+  <meta name="description" content="Portfolio de David Rosas, analista SOC N2 y especialista SIEM en Telefónica Tech. Proyectos de desarrollo con Python, datos y web.">
+  <meta property="og:title" content="David Rosas · Analista SOC y especialista SIEM">
+  <meta property="og:description" content="Detección, respuesta a incidentes y herramientas propias en Python y JavaScript.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Schibsted+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script type="module" src="assets/js/main.js"></script>
 </head>
 <body>
-    <main>
-        <div class="contenido-Index">
-            <h2>David Rosas</h2>
-            <h3>Desarrollador Web | Estudiante de Ciberseguridad </h3>
-            <ul>
-                <li><a id="instagram" href="https://www.instagram.com/_rosass0/"><i class="fa fa-instagram fa-2x" aria-hidden="true"></i></a></li>
-                <li><a id="linkedin" href="https://www.linkedin.com/in/DavidRosas02/"><i class="fa fa-linkedin-square fa-2x" aria-hidden="true"></i></a></li>
-                <li><a href="https://github.com/davidroses02"><i class="fa fa-github fa-2x" aria-hidden="true"></i></a></i></li>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+
+  <header class="site-header">
+    <div class="wrap site-header__inner">
+      <a class="brand" href="#inicio">David Rosas</a>
+      <nav aria-label="Secciones">
+        <ul class="nav">
+          <li><a href="#proyectos">Proyectos</a></li>
+          <li><a href="#experiencia">Experiencia</a></li>
+          <li><a href="#formacion">Formación</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="hero wrap" id="inicio">
+      <div class="hero__intro">
+        <h1 class="hero__name">David Rosas</h1>
+        <p class="hero__role">Analista SOC N2 y especialista SIEM en Telefónica Tech.</p>
+        <p class="hero__text">
+          Respondo a incidentes, diseño casos de uso de detección en Google SecOps y
+          trabajo para que el equipo reciba menos ruido y más alertas que importan.
+          Fuera del turno construyo herramientas con Python y JavaScript, y las publico aquí.
+        </p>
+        <div class="hero__actions">
+          <a class="button" href="#proyectos">Ver proyectos</a>
+          <a class="link" href="mailto:davidrosasalcaraz@gmail.com">davidrosasalcaraz@gmail.com</a>
+        </div>
+      </div>
+
+      <figure class="rule" aria-labelledby="rule-caption">
+        <pre class="rule__code" aria-hidden="true"><code><span class="l"><span class="k">rule</span> <span class="n">david_rosas</span> {</span>
+<span class="l">  <span class="k">meta:</span></span>
+<span class="l">    author = <span class="s">"David Rosas"</span></span>
+<span class="l">    location = <span class="s">"Córdoba, España"</span></span>
+<span class="l">    languages = <span class="s">"ES nativo, EN medio"</span></span>
+<span class="l">  <span class="k">events:</span></span>
+<span class="l">    <span class="v">$d</span>.role = <span class="s">"SOC Analyst N2"</span></span>
+<span class="l">    <span class="v">$d</span>.focus = <span class="s">"SIEM / SOAR"</span></span>
+<span class="l">    <span class="v">$d</span>.soc_since = <span class="s">"2023"</span></span>
+<span class="l">    <span class="v">$d</span>.cert = <span class="s">"Google Security Operations"</span></span>
+<span class="l">    <span class="v">$d</span>.builds = <span class="r">/python|javascript|sql/</span> nocase</span>
+<span class="l">  <span class="k">condition:</span></span>
+<span class="l">    <span class="v">$d</span></span>
+<span class="l">}</span></code></pre>
+      </figure>
+    </section>
+
+    <section class="section wrap" id="proyectos" aria-labelledby="proyectos-titulo">
+      <div class="section__head">
+        <h2 id="proyectos-titulo">Proyectos</h2>
+        <p class="section__lead">
+          Tres proyectos de dificultad creciente para practicar el recorrido completo de los datos:
+          de una API pública a una base de datos, y de ahí a un panel web. Cada uno tendrá su demo
+          en esta misma web cuando esté terminado.
+        </p>
+      </div>
+
+      <ol class="series" id="serie" aria-label="Serie de proyectos de datos">
+        <li class="loading">Cargando proyectos…</li>
+      </ol>
+
+      <h3 class="subhead">Proyectos anteriores</h3>
+      <ul class="archive" id="anteriores"></ul>
+
+      <noscript>
+        <p>Activa JavaScript para ver la lista de proyectos, o consúltalos en
+        <a href="https://github.com/davidroses02">mi GitHub</a>.</p>
+      </noscript>
+    </section>
+
+    <section class="section wrap" id="experiencia" aria-labelledby="experiencia-titulo">
+      <div class="section__head">
+        <h2 id="experiencia-titulo">Experiencia</h2>
+        <p class="section__lead">En SOC desde 2023: de analista junior a nivel 2 y especialista SIEM.</p>
+      </div>
+
+      <ol class="timeline">
+        <li class="job">
+          <p class="job__date"><time datetime="2026-05">may 2026</time> – actualidad</p>
+          <div class="job__body">
+            <h3 class="job__title">SOC Analyst N2 para BBVA CIB</h3>
+            <p class="job__org">Telefónica Tech</p>
+            <ul class="job__points">
+              <li>Respuesta a incidentes de ciberseguridad para el servicio de BBVA Corporate &amp; Investment Banking.</li>
+              <li>Lidero mejoras del servicio con SIEM, SOAR y Jira para hacer más madura la respuesta a incidentes.</li>
+              <li>Estudios volumétricos de casos de uso para reducir el ruido y la fatiga de alertas.</li>
             </ul>
-            <h3><a href="principal.html">Ver portfolio --> </a></h3>
-            
+          </div>
+        </li>
+        <li class="job">
+          <p class="job__date"><time datetime="2025-04">abr 2025</time> – actualidad</p>
+          <div class="job__body">
+            <h3 class="job__title">SIEM Specialist, Chronicle</h3>
+            <p class="job__org">Telefónica Tech</p>
+            <ul class="job__points">
+              <li>Diseño, desarrollo y prueba de casos de uso, con análisis del volumen de logs para afinar la detección.</li>
+              <li>Búsquedas complejas de eventos y análisis avanzado de consultas en el SIEM.</li>
+              <li>Ajuste de playbooks y resolución de incidencias en Chronicle SOAR.</li>
+              <li>Miembro del equipo de escalado 24/7.</li>
+            </ul>
+          </div>
+        </li>
+        <li class="job">
+          <p class="job__date"><time datetime="2024-06">jun 2024</time> – actualidad</p>
+          <div class="job__body">
+            <h3 class="job__title">SOC Analyst N2, Service Backup</h3>
+            <p class="job__org">Telefónica Tech</p>
+            <ul class="job__points">
+              <li>Gestión y escalado de incidentes con Chronicle, CrowdStrike y FireEye.</li>
+              <li>Coordinación del equipo, propuestas de mejora y automatización de procesos.</li>
+              <li>Definición de requisitos para nuevos casos de uso SIEM.</li>
+            </ul>
+          </div>
+        </li>
+        <li class="job">
+          <p class="job__date"><time datetime="2023-09">sep 2023</time> – <time datetime="2024-06">jun 2024</time></p>
+          <div class="job__body">
+            <h3 class="job__title">SOC Analyst Junior</h3>
+            <p class="job__org">Cyberproof</p>
+            <ul class="job__points">
+              <li>Análisis y correlación de alertas con CrowdStrike, QRadar, Sentinel, Microsoft Defender, Splunk y Proofpoint.</li>
+              <li>Procedimientos de análisis y propuestas para mejorar las reglas de detección.</li>
+            </ul>
+          </div>
+        </li>
+        <li class="job">
+          <p class="job__date"><time datetime="2023-02">feb 2023</time> – <time datetime="2023-08">ago 2023</time></p>
+          <div class="job__body">
+            <h3 class="job__title">SOC Analyst Junior, prácticas</h3>
+            <p class="job__org">Solutia Cybersecurity</p>
+            <ul class="job__points">
+              <li>Trabajo diario con CrowdStrike, Rapid7 y Skyhigh Security, y desarrollo en Python.</li>
+            </ul>
+          </div>
+        </li>
+        <li class="job">
+          <p class="job__date"><time datetime="2022-09">sep 2022</time> – <time datetime="2022-12">dic 2022</time></p>
+          <div class="job__body">
+            <h3 class="job__title">Desarrollador junior, prácticas de FP</h3>
+            <p class="job__org">YouForget.me</p>
+            <ul class="job__points">
+              <li>Aplicaciones de OSINT en Python: recogida y análisis de datos por API y scraping.</li>
+            </ul>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <section class="section wrap" id="herramientas" aria-labelledby="herramientas-titulo">
+      <div class="section__head">
+        <h2 id="herramientas-titulo">Con qué trabajo</h2>
+      </div>
+      <div class="tools">
+        <div class="tools__group">
+          <h3>Detección y respuesta</h3>
+          <p>Google SecOps (Chronicle SIEM y SOAR), QRadar, Microsoft Sentinel, Splunk, Rapid7, Jira</p>
         </div>
-        <div class="img-Index">
-            <img src="img/code.jpg" alt="foto">
+        <div class="tools__group">
+          <h3>EDR y protección</h3>
+          <p>CrowdStrike, Microsoft Defender, FireEye, Proofpoint, Skyhigh Security</p>
         </div>
-    </main>
+        <div class="tools__group">
+          <h3>Desarrollo</h3>
+          <p>Python, JavaScript, HTML y CSS, SQL, Bash, PHP, Java, C</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap" id="formacion" aria-labelledby="formacion-titulo">
+      <div class="section__head">
+        <h2 id="formacion-titulo">Formación</h2>
+      </div>
+      <div class="education">
+        <div class="cert">
+          <p class="cert__kind">Certificación</p>
+          <p class="cert__name">Google Cloud Professional Security Operations Engineer</p>
+        </div>
+        <ul class="studies">
+          <li>
+            <h3>CFGS Desarrollo de Aplicaciones Web</h3>
+            <p>IES Gran Capitán, Córdoba. 2020&nbsp;–&nbsp;2022</p>
+          </li>
+          <li>
+            <h3>42 Málaga, Fundación Telefónica</h3>
+            <p>Cursus de programación en C, dos círculos completados. 2022&nbsp;–&nbsp;2023</p>
+          </li>
+          <li>
+            <h3>CFGM Sistemas Microinformáticos y Redes</h3>
+            <p>IES Tierno Galván, Córdoba. 2018&nbsp;–&nbsp;2020</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section wrap contact" id="contacto" aria-labelledby="contacto-titulo">
+      <h2 id="contacto-titulo">Contacto</h2>
+      <p class="contact__text">La forma más rápida de hablar conmigo es por email.</p>
+      <a class="contact__mail" href="mailto:davidrosasalcaraz@gmail.com">davidrosasalcaraz@gmail.com</a>
+      <ul class="contact__links">
+        <li><a href="https://www.linkedin.com/in/DavidRosas02/">LinkedIn</a></li>
+        <li><a href="https://github.com/davidroses02">GitHub</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>© <span id="year">2026</span> David Rosas. Hecho a mano con HTML, CSS y JavaScript, sin frameworks.
+        <a href="https://github.com/davidroses02/davidroses02.github.io">Ver el código</a>.</p>
+    </div>
+  </footer>
 </body>
 </html>

@@ -1,0 +1,67 @@
+{
+  "serie": [
+    {
+      "id": "radar-kev",
+      "title": "Radar KEV",
+      "status": "en-desarrollo",
+      "summary": "Panel de las vulnerabilidades que CISA confirma como explotadas. Descarga el catálogo KEV, lo limpia con pandas, lo guarda en SQLite y lo sirve con una API Flask a un panel con gráficas. Apps Script revisa el catálogo cada día y avisa por email de las novedades.",
+      "stack": [
+        "Python",
+        "pandas",
+        "SQLite",
+        "Flask",
+        "JavaScript",
+        "Chart.js",
+        "Apps Script"
+      ],
+      "demo": null,
+      "repo": null
+    },
+    {
+      "id": "priorizador",
+      "title": "Priorizador de vulnerabilidades",
+      "status": "planificado",
+      "summary": "Recibe un informe de hallazgos en CSV y enriquece cada CVE con su CVSS (NVD), su probabilidad de explotación (EPSS) y si está en el KEV, para ordenar qué parchear primero. Genera el informe de afectación en Google Docs.",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "PostgreSQL",
+        "Docker",
+        "JavaScript",
+        "Apps Script"
+      ],
+      "demo": null,
+      "repo": null
+    },
+    {
+      "id": "mini-siem",
+      "title": "Mini-SIEM",
+      "status": "planificado",
+      "summary": "Ingesta de logs a escala, reglas de detección escritas en YAML, enriquecimiento asíncrono de IPs con threat intelligence y un panel de investigación con alertas en tiempo real.",
+      "stack": [
+        "Python",
+        "asyncio",
+        "PostgreSQL",
+        "WebSockets",
+        "JavaScript",
+        "Apps Script"
+      ],
+      "demo": null,
+      "repo": null
+    }
+  ],
+  "anteriores": [
+    {
+      "title": "Mastermind en JavaScript",
+      "year": 2022,
+      "summary": "El juego Mastermind, con la lógica separada de la vista.",
+      "repo": "https://github.com/iesgrancapitan-dwec/ud6-a1-mastemind-davidroses02"
+    },
+    {
+      "title": "API de contactos en PHP",
+      "year": 2022,
+      "summary": "API REST con patrón modelo-vista-controlador.",
+      "repo": "https://github.com/davidroses02/APIContactos"
+    }
+  ]
+}
